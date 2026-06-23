@@ -1,0 +1,8 @@
+./dist
+./build
+.env
+./github
+./_pycache
+.spec
+.md
+./.venv

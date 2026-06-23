@@ -1,0 +1,5 @@
+moviepy
+Pillow
+nltk
+gTTS
+# pygame is optional for moviepy, skipping it to avoid build issues on Python 3.13
