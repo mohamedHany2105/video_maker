@@ -1,8 +1,19 @@
-./dist
-./build
+# Build and distribution
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment
 .env
-./github
-./_pycache
-.spec
-.md
-./.venv
+.venv/
+venv/
+env/
+
+# Editor/Internal
+.vscode/
+.github/
